@@ -23,10 +23,10 @@ For regular users who are searching for resources, this API fetches Curation by 
 
 This API fetches a list of all the Curations present in the database. 
 
-## all_mentors
+## /api/all_mentors
 
 This API fetches a list of all the mentors who have signed up on the platform. 
 
-## add_curation
+## /api/add_curation
 
 This API is used when mentors need to add a new curation. Mentors can add details such as topic, resources like books, articles, courses, videos, etc. A mentor can have any number of curations. 
