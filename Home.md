@@ -7,3 +7,4 @@ Some important information about the project:
 - [How to set up the project for development](https://github.com/QEDK/Mentored#%EF%B8%8F-installation)
 - [How to start contributing](https://github.com/QEDK/Mentored/blob/master/CONTRIBUTING.md)
 - [API Development and usage](https://github.com/QEDK/Mentored/wiki/Backend-APIs)
+- [Deployment and Security](https://github.com/QEDK/Mentored/wiki/Deployment-and-Security)
